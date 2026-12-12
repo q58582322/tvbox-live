@@ -3556,7 +3556,25 @@
    "logo": "https://epg.112114.xyz/logo/{name}.png"
   },
   {
-   "name": "咪咕直播(移动)",
+   "name": "咪咕直播(局域网)",
+   "type": 0,
+   "url": "http://10.0.0.35:8899/migu.m3u",
+   "playerType": 1,
+   "ua": "okhttp/3.12.0",
+   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  },
+  {
+   "name": "咪咕直播(公网IPv6)",
+   "type": 0,
+   "url": "http://[2409:8a20:54a1:c630:a412:fa0b:cf0a:9b9f]:8899/migu.m3u",
+   "playerType": 1,
+   "ua": "okhttp/3.12.0",
+   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  },
+  {
+   "name": "咪咕直播(公网)",
    "type": 0,
    "url": "https://macbookqq.tail1c46c8.ts.net:8443/migu/migu.m3u",
    "playerType": 1,
