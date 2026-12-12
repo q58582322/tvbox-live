@@ -3538,6 +3538,24 @@
  ],
  "lives": [
   {
+   "name": "央视+卫视",
+   "type": 0,
+   "url": "https://fastly.jsdelivr.net/gh/q58582322/tvbox-live@main/tvbox.txt",
+   "playerType": 1,
+   "ua": "okhttp/3.15",
+   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  },
+  {
+   "name": "央视+卫视(备用1)",
+   "type": 0,
+   "url": "https://gcore.jsdelivr.net/gh/q58582322/tvbox-live@main/tvbox.txt",
+   "playerType": 1,
+   "ua": "okhttp/3.15",
+   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  },
+  {
    "name": "央视+卫视(内联)",
    "ua": "okhttp/3.15",
    "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
@@ -3715,24 +3733,6 @@
      ]
     }
    ]
-  },
-  {
-   "name": "央视+卫视(fastly)",
-   "type": 0,
-   "url": "https://fastly.jsdelivr.net/gh/q58582322/tvbox-live@main/tvbox.txt",
-   "playerType": 1,
-   "ua": "okhttp/3.15",
-   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-   "logo": "https://epg.112114.xyz/logo/{name}.png"
-  },
-  {
-   "name": "央视+卫视(gcore)",
-   "type": 0,
-   "url": "https://gcore.jsdelivr.net/gh/q58582322/tvbox-live@main/tvbox.txt",
-   "playerType": 1,
-   "ua": "okhttp/3.15",
-   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-   "logo": "https://epg.112114.xyz/logo/{name}.png"
   }
  ]
 }
