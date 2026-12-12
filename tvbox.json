@@ -3576,7 +3576,7 @@
   {
    "name": "咪咕直播(公网)",
    "type": 0,
-   "url": "https://macbookqq.tail1c46c8.ts.net:8443/migu/migu.m3u",
+   "url": "https://rex-nas.tail1c46c8.ts.net:8443/migu.m3u",
    "playerType": 1,
    "ua": "okhttp/3.12.0",
    "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
